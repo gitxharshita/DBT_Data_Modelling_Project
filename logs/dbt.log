@@ -1,0 +1,32 @@
+[0m15:42:18.033334 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001519621E9F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015198EB5190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015198E30590>]}
+
+
+============================== 15:42:18.129888 | ee6cec35-4420-453c-bb06-938a561d2a7f ==============================
+[0m15:42:18.129888 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:42:18.131341 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\dell\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m15:42:49.121900 [debug] [MainThread]: Starter project path: C:\Users\dell\OneDrive\Documents\DE Stuffs\DBT_Bootcamp\.venv\Lib\site-packages\dbt\include\starter_project
+[0m15:42:49.215622 [info ] [MainThread]: 
+Your new dbt project "dbt_project_dev" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:42:49.215622 [info ] [MainThread]: Setting up your profile.
+[0m15:42:56.612562 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m15:42:56.612562 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m15:42:56.612562 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m15:43:47.251356 [info ] [MainThread]: Profile dbt_project_dev written to C:\Users\dell\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m15:43:47.255992 [debug] [MainThread]: Command `dbt init` succeeded at 15:43:47.254981 after 89.52 seconds
+[0m15:43:47.257014 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000015199118260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151AD1FEA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000151ADC57980>]}
+[0m15:43:47.257014 [debug] [MainThread]: Flushing usage events
+[0m15:43:48.784729 [debug] [MainThread]: An error was encountered while trying to flush usage events
