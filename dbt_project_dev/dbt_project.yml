@@ -33,14 +33,14 @@ models:
   dbt_project_dev:
     # Config indicated by + and applies to all files under models/example/
     bronze:
-      +materialized: table #configuration
-      schema: bronze
+      +materialized: table # configuration
+      +schema: bronze
     silver:
-      +materialized: table #configuration
-      schema: silver
+      +materialized: table # configuration
+      +schema: silver
     gold:
-      +materialized: table #configuration
-      schema: gold
+      +materialized: table # configuration
+      +schema: gold
 seeds:
   dbt_project_dev:
     +schema: bronze

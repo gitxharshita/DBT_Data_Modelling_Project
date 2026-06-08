@@ -8,4 +8,14 @@ dbt_project_dev:
       threads: 1
       token: dapi5fb33848f91eb1ad1c3a90ba1cf80796
       type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-9238b659-cbd0.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/5cccd4c83b5fd8e7
+      schema: default
+      threads: 1
+      token: dapi5fb33848f91eb1ad1c3a90ba1cf80796
+      type: databricks
   target: dev
+
+
