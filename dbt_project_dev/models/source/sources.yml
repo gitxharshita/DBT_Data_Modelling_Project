@@ -9,7 +9,4 @@ sources:
       - name: dim_store
       - name: fact_returns
       - name: fact_sales
-
-  - name: stripe
-    tables:
-      - name: payments
+      - name: items
