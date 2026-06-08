@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# DBT sensitive files
+dbt_project_dev/profiles.yml
